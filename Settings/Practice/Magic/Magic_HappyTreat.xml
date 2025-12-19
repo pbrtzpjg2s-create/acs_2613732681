@@ -1,0 +1,30 @@
+<Magics><List>
+	<Magic Name="Magic_HappyTreat" Type="Class">
+		<DisplayName>送客十八手</DisplayName>
+		<Desc>太一门桑拿房代代相传的特色按摩手法，脱衣按摩送客一条龙服务。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<!--施展动画-->
+		<Ani>shentong2</Ani>
+		<!--神通的情感类型 None中性 Good好事 Bad坏事 VeryBad非常坏-->
+		<Kind>Good</Kind>
+		<!--灵气消耗-->
+		<CostLing>100</CostLing>
+		<!--消耗寿命-->
+		<CostAge>0</CostAge>		
+		<!--天谴-->
+		<Penalty>0</Penalty>		
+		<!--门派善名-->
+		<ScoreGood>20</ScoreGood>
+		<!--自定义数值参数 支持1到5-->
+		<Param1>5</Param1>	
+		<!--神通的释放模式 None直接释放 Single单体目标 Line划线 Straight划线(不能斜) Rect区域 Ellipse椭圆-->
+		<SelectMode>Single</SelectMode>
+		<!--如果对NPC释放，NPC的反应动画-->
+		<TargetAni>dazuo</TargetAni>		
+		<SelectTarget>Npc</SelectTarget>
+		<!--对应的Lua对象名字 参考Example_Magic-->
+		<ClassName>HappyTreat_Magic</ClassName>
+		<!--使用神通时的UI提示-->
+		<TargetDesc>请选择一位贵客</TargetDesc>
+	</Magic>
+</List></Magics>

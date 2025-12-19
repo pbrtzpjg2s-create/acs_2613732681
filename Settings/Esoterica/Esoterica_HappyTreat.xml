@@ -1,0 +1,13 @@
+﻿<Esotericas><List>
+	<Esoterica Name="Magic_Esoterica_HappyTreat">
+		<DisplayName>送客十八手</DisplayName>
+		<Icon>res/Sprs/ui/icon_xixing01</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>1</Difficulty>
+		<GLevel>Qi</GLevel>
+		<EffectDesc>[size=10][color=#D06508]习得神通：送客十八手\n太一门桑拿房代代相传的特色按摩手法，脱衣按摩送客一条龙服务。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>Magic_HappyTreat</li>
+		</Magics>
+	</Esoterica>
+</List></Esotericas>

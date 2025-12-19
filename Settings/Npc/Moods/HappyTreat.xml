@@ -1,0 +1,10 @@
+﻿<MoodDefs><List>
+	<Mood Name="HappyTreat">
+		<DisplayName>通体舒泰</DisplayName>
+		<Desc>太一门特色桑拿按摩，让您卸去重担，浑身轻松。</Desc>
+		<StoryDesc>因为做了一次太一门特色桑拿而觉得通体舒泰</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<Value>200</Value>
+		<Duration>0.1</Duration>
+	</Mood>	
+</List></MoodDefs>

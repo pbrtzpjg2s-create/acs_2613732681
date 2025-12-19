@@ -1,0 +1,21 @@
+<Stories><List>
+	<Story Name="Secrets_Magic_HappyTreat"  Parent="BaseFillingStory">
+		<DisplayName>失传秘技</DisplayName>
+		<Desc>[NAME]来到[PLACE]，发现了一个木质小屋，隐隐透出些许热气。</Desc>
+		<Selections>
+			<li>
+				<Display>探索小屋</Display>
+				<OKResult>me:AddMsg(XT("原来是曾经太一门对外开放的桑拿房，[NAME]四处搜索，回忆起了太一门桑拿房快乐的时光。"));me:AddMsg(XT("四下搜索后，[NAME]找到了太一门代代相传的按摩手法[color=#FF0000]《送客十八手》[/color]！"));me:DropEsoteric("Magic_Esoterica_HappyTreat", 1);story:FinishSecret();</OKResult>
+				<NOResult>me:AddMsg(XT("原来是曾经太一门对外开放的桑拿房，[NAME]四处搜索，回忆起了太一门桑拿房快乐的时光。"));me:AddMsg(XT("四下搜索后，[NAME]并未找到遗留的物品，传说中太一门代代相传的按摩手法终究是失传了。"));story:FinishSecret();</NOResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult><![CDATA[	
+				me:AddMsg(XT("[NAME]想起了外界关于太一桑拿房不好的传闻，浑身一抖，转身离去。"));
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>
